@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v2.0.5] - 2026-12-10
+### :sparkles: New Features
+- [`c293613`](https://github.com/Crysthamus/tree-sitter-wasm/commit/c2936130cc6b9f942a9f82ca3a705b8eaa355fb5) - **parsers**: update LOTS of parsers *(commit by [@Crysthamus](https://github.com/Crysthamus))*
+
+### :wrench: Chores
+- [`01bfbea`](https://github.com/Crysthamus/tree-sitter-wasm/commit/01bfbea474ce4346fbb6db0ad4dce82df6e02fd3) - **deps-dev**: bump tree-sitter-cli from 0.27.0 to 0.27.1 *(PR [#18](https://github.com/Crysthamus/tree-sitter-wasm/pull/18) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`ad5b7b4`](https://github.com/Crysthamus/tree-sitter-wasm/commit/ad5b7b4beae63ef626668d923f41cfc5de0fce09) - **deps-dev**: bump p-map from 7.0.8 to 7.1.1 *(PR [#17](https://github.com/Crysthamus/tree-sitter-wasm/pull/17) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`bf99103`](https://github.com/Crysthamus/tree-sitter-wasm/commit/bf991034d67a9e2d8d742eb4a26f82eaf7df5bef) - **deps**: bump justinthelaw/maximize-github-runner-space *(PR [#20](https://github.com/Crysthamus/tree-sitter-wasm/pull/20) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`b2b0c2f`](https://github.com/Crysthamus/tree-sitter-wasm/commit/b2b0c2fd7342ca565a47d2be8d8e332d03bb8d8e) - **deps**: bump sigstore/cosign-installer from 4.1.2 to 4.1.3 *(PR [#23](https://github.com/Crysthamus/tree-sitter-wasm/pull/23) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`14f0bb9`](https://github.com/Crysthamus/tree-sitter-wasm/commit/14f0bb93f03c0fad1edb88b011721c00a427ea3d) - **deps-dev**: bump tree-sitter-cli from 0.27.1 to 0.27.2 *(PR [#22](https://github.com/Crysthamus/tree-sitter-wasm/pull/22) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+
+
 ## [v2.0.4] - 2026-10-06
 ### :wrench: Chores
 - [`1500b80`](https://github.com/Crysthamus/tree-sitter-wasm/commit/1500b80eca8dcda8da1a3286b524435fc5e2d824) - bump to 2.0.4 *(commit by [@Crysthamus](https://github.com/Crysthamus))*
@@ -171,3 +183,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v2.0.2]: https://github.com/Crysthamus/tree-sitter-wasm/compare/v2.0.1...v2.0.2
 [v2.0.3]: https://github.com/Crysthamus/tree-sitter-wasm/compare/v2.0.2...v2.0.3
 [v2.0.4]: https://github.com/Crysthamus/tree-sitter-wasm/compare/v2.0.3...v2.0.4
+[v2.0.5]: https://github.com/Crysthamus/tree-sitter-wasm/compare/v2.0.4...v2.0.5
