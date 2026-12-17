@@ -51,7 +51,7 @@ jobs:
           fetch-depth: 0
 
       - name: Free Runner Space
-        uses: justinthelaw/maximize-github-runner-space@bbaad53e5c844645ef54d9309adf96be46ab159e
+        uses: justinthelaw/maximize-github-runner-space@1405e66dd76b2abd1af227ecae08ffcea76a934d
         with:
           skip-components: cached-node, cached-python
           swapfile-size: 50G
