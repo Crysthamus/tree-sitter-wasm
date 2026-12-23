@@ -62,7 +62,7 @@
     "tree-sitter-bash": "^0.25.1",
     "tree-sitter-bibtex": "git+https://github.com/latex-lsp/tree-sitter-bibtex.git#8d04ed27b3bc7929f14b7df9236797dab9f3fa66",
     "tree-sitter-c": "^0.24.1",
-    "tree-sitter-c-sharp": "^0.24.0",
+    "tree-sitter-c-sharp": "^0.25.0",
     "tree-sitter-cli": "^0.27.0",
     "tree-sitter-clojure": "git+https://github.com/sogaiu/tree-sitter-clojure.git#e43eff80d17cf34852dcd92ca5e6986d23a7040f",
     "tree-sitter-cmake": "git+https://github.com/uyha/tree-sitter-cmake.git#a3ec2b2144daf7132e7ee824d8cab9610523d10f",
