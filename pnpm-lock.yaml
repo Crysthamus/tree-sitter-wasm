@@ -253,7 +253,7 @@ importers:
         version: 0.24.0
       tree-sitter-cli:
         specifier: ^0.27.0
-        version: 0.27.2
+        version: 0.27.3
       tree-sitter-clojure:
         specifier: git+https://github.com/sogaiu/tree-sitter-clojure.git#e43eff80d17cf34852dcd92ca5e6986d23a7040f
         version: https://codeload.github.com/sogaiu/tree-sitter-clojure/tar.gz/e43eff80d17cf34852dcd92ca5e6986d23a7040f
@@ -752,8 +752,8 @@ packages:
     engines: {node: '>=12.0.0'}
     hasBin: true
 
-  tree-sitter-cli@0.27.2:
-    resolution: {integrity: sha512-uuqW/tbzkGaV5pJeNYI0OwixzpXg3Ozx3XH3DXhnSz8DCrvQp5JACLr4/0y9C5AfmL6irfLoTkvN1338m8UGYw==}
+  tree-sitter-cli@0.27.3:
+    resolution: {integrity: sha512-y3DOGnPU0zSEEyKRAr5gdJdmKxZ29l5tGjg0egOEt+Whcdsqdm2bEpDpEe3IEZspCXIYipu09dDpO+jMRH5RzQ==}
     engines: {node: '>=12.0.0'}
     hasBin: true
 
@@ -1536,7 +1536,7 @@ snapshots:
 
   tree-sitter-cli@0.26.13: {}
 
-  tree-sitter-cli@0.27.2: {}
+  tree-sitter-cli@0.27.3: {}
 
   tree-sitter-clojure@https://codeload.github.com/sogaiu/tree-sitter-clojure/tar.gz/e43eff80d17cf34852dcd92ca5e6986d23a7040f: {}
 
